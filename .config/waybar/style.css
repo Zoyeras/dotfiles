@@ -1,0 +1,47 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font";
+    font-weight: bold;
+    font-size: 13px;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+/* Agregamos #custom-notification a la lista para que tenga el mismo diseño de cápsula */
+#workspaces, #clock, #cpu, #memory, #network, #pulseaudio, #tray, #custom-notification {
+    background: rgba(15, 15, 15, 0.85); 
+    margin: 5px 2px;
+    padding: 0px 15px;
+    border-radius: 15px;
+    border: 1px solid rgba(51, 204, 255, 0.3);
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Efecto especial para el workspace activo */
+#workspaces button.active {
+    background: linear-gradient(45deg, #33ccff, #00ff99);
+    color: #000;
+    border-radius: 12px;
+    margin: 3px 0;
+}
+
+#clock {
+    color: #33ccff;
+    font-size: 14px; /* Un poco más equilibrado */
+    border: 1px solid #33ccff;
+}
+
+/* Estilo específico para notificaciones */
+#custom-notification {
+    color: #00ff99; /* Lo cambié a verde cian para que combine con tu CPU */
+    font-size: 16px;
+    padding-right: 20px; /* Un poco más de espacio al final de la barra */
+}
+
+#cpu { color: #00ff99; }
+#memory { color: #ff5e00; }
+#network { color: #33ccff; }
+#pulseaudio { color: #8892b0; }
